@@ -3,13 +3,6 @@
 > 按住手指划过 —— 切开水果。粒子飞溅、果汁四散、三连切触发慢动作。
 > 四个世界 · 二十四个关卡 · 无尽模式 · 浅色 / 深色 · 可安装的 PWA。
 
-![](preview/home-dark.jpg)
-
-| 深色 · 关卡 | 浅色 · 游戏 | 结算 |
-| --- | --- | --- |
-| ![](preview/world-dark.jpg) | ![](preview/game-light.jpg) | ![](preview/result-dark.jpg) |
-
-> 更多截图见 `preview/`（深/浅色首页、世界地图、游戏、设置、横屏、桌面端）。
 
 ## 跑起来
 
