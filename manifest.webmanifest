@@ -1,0 +1,27 @@
+{
+  "name": "果刃 · Fruitblade",
+  "short_name": "果刃",
+  "description": "指尖划过，切开水果。四个世界、二十四个关卡，粒子飞溅与慢动作，支持浅色/深色模式与离线安装。",
+  "version": "1.1.0",
+  "id": "./",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0c0a14",
+  "theme_color": "#0c0a14",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "继续切果", "short_name": "继续", "url": "./?play=continue" },
+    { "name": "无尽模式", "short_name": "无尽", "url": "./?play=endless" }
+  ]
+}
