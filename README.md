@@ -1,5 +1,28 @@
-# fruit_blade
-A fruit blade game by AI
+# 果刃 · Fruitblade
+
+> 按住手指划过 —— 切开水果。粒子飞溅、果汁四散、三连切触发慢动作。
+> 四个世界 · 二十四个关卡 · 无尽模式 · 浅色 / 深色 · 可安装的 PWA。
+
+![](preview/home-dark.jpg)
+
+| 深色 · 关卡 | 浅色 · 游戏 | 结算 |
+| --- | --- | --- |
+| ![](preview/world-dark.jpg) | ![](preview/game-light.jpg) | ![](preview/result-dark.jpg) |
+
+> 更多截图见 `preview/`（深/浅色首页、世界地图、游戏、设置、横屏、桌面端）。
+
+## 跑起来
+
+纯静态站点，无构建步骤、无依赖、无网络请求（除自身文件）。
+
+```bash
+./serve.sh            # http://127.0.0.1:8910/
+# 或
+python3 -m http.server 8910 --bind 127.0.0.1
+# 或任意静态服务器，例如 npx serve .
+```
+
+> Service Worker 与「安装到桌面」需要 `https://` 或 `localhost` / `127.0.0.1`。
 
 ## 玩法
 
@@ -16,6 +39,22 @@ A fruit blade game by AI
 - 零失误（无炸弹、无漏果）通关会得到一枚皇冠。
 - 每通关一个世界的 3 个关卡，解锁下一个世界。
 - 无尽模式：三条命，越切越快，纪录保存在本地。
+
+## 项目结构
+
+```
+index.html                 单页外壳 + 图标精灵 + 全部界面结构
+manifest.webmanifest       PWA 清单（standalone、图标、快捷方式）
+sw.js                      Service Worker（导航网络优先，静态资源 SWR）
+src/styles.css             设计系统：深/浅双主题、响应式布局、动效
+src/data.js                世界 / 关卡 / 水果参数 / 星级与解锁规则
+src/store.js               localStorage 存档（节流写盘、隐私模式降级）
+src/audio.js               Web Audio 实时合成音效与生成式背景音乐
+src/game.js                Canvas 2D 引擎：抛射、刀光、切半、粒子、慢动作
+src/main.js                界面编排、路由、PWA 安装、前后台音频生命周期
+assets/icons/              矢量图标 + 渲染好的 192/512/maskable/apple-touch 图标
+preview/                   界面截图（10 张 JPEG，共约 350 KB）
+```
 
 ## 技术要点
 
@@ -79,3 +118,7 @@ A fruit blade game by AI
 - Service Worker 激活、14 项资源预缓存、断网后重载仍可开局
 - 360 / 320 / 390 / 430 宽度与横屏 844×390 无横向溢出
 - 全程无 console error / page error
+
+## 许可
+
+示例项目，可自由修改取用。
